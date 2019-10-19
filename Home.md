@@ -1,3 +1,5 @@
+# Some words about the PHP Firebird driver
+
 After controversial discussions with the PHP community regarding the further development of the ibase driver, we decided to distribute the driver under the leadership of the Firebird community.
 
 However, this is only the first step in a long journey to further develop the driver and its capabilities.
