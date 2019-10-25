@@ -20,7 +20,7 @@ If the configure process passes you will get following message:
 $ Build complete.
 $ Don't forget to run 'make test'.
 ```
-You can find the `interbase.so` file in directory `php-firebird/modules`. Copy the file to your php extension dir and restart your webserver.
+You can find the `interbase.so` file in directory `php-firebird/modules`. Copy the file to your php extension dir, add it to the php.ini and restart your webserver.
 
 ## Clean up your working directory
 After you've created the binary data, many temporary files will be created in your working directory. These can be removed with the command `phpize --clean`. Then you have a tidy directory again.
